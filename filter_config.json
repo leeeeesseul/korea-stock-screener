@@ -1,0 +1,136 @@
+{
+  "_comment": "backtest/apply.py 가 자동 갱신합니다. 직접 수정도 가능합니다.",
+  "updated_at": "2026-04-28T18:04:40",
+  "based_on_samples": 1454,
+  "thresholds": {
+    "s2": 3,
+    "s3": 4,
+    "s4": 6
+  },
+  "condition_weights": {
+    "pnf_ok": 2,
+    "ma_aligned": 2,
+    "bb_ok": 2,
+    "ichimoku_ok": 2,
+    "adx_ok": 2,
+    "grid_ok": 2,
+    "rsi_ok": 0,
+    "disparity_ok": 0,
+    "stoch_ok": 0,
+    "entry_near_support": 0
+  },
+  "change_log": [
+    {
+      "ts": "2026-04-27T16:21:00",
+      "type": "threshold",
+      "field": "s2",
+      "from": 2,
+      "to": 3,
+      "samples": 93
+    },
+    {
+      "ts": "2026-04-27T16:21:00",
+      "type": "threshold",
+      "field": "s3",
+      "from": 3,
+      "to": 2,
+      "samples": 93
+    },
+    {
+      "ts": "2026-04-27T16:21:00",
+      "type": "weight",
+      "field": "pnf_ok",
+      "from": 1,
+      "to": 2,
+      "samples": 93
+    },
+    {
+      "ts": "2026-04-27T16:21:00",
+      "type": "weight",
+      "field": "ma_aligned",
+      "from": 1,
+      "to": 2,
+      "samples": 93
+    },
+    {
+      "ts": "2026-04-27T16:21:00",
+      "type": "weight",
+      "field": "bb_ok",
+      "from": 1,
+      "to": 2,
+      "samples": 93
+    },
+    {
+      "ts": "2026-04-27T16:21:00",
+      "type": "weight",
+      "field": "ichimoku_ok",
+      "from": 1,
+      "to": 2,
+      "samples": 93
+    },
+    {
+      "ts": "2026-04-27T16:21:00",
+      "type": "weight",
+      "field": "adx_ok",
+      "from": 1,
+      "to": 2,
+      "samples": 93
+    },
+    {
+      "ts": "2026-04-27T16:21:00",
+      "type": "weight",
+      "field": "grid_ok",
+      "from": 1,
+      "to": 2,
+      "samples": 93
+    },
+    {
+      "ts": "2026-04-27T16:21:00",
+      "type": "weight",
+      "field": "rsi_ok",
+      "from": 1,
+      "to": 0,
+      "samples": 93
+    },
+    {
+      "ts": "2026-04-27T16:21:00",
+      "type": "weight",
+      "field": "disparity_ok",
+      "from": 1,
+      "to": 0,
+      "samples": 93
+    },
+    {
+      "ts": "2026-04-27T16:21:00",
+      "type": "weight",
+      "field": "stoch_ok",
+      "from": 1,
+      "to": 0,
+      "samples": 93
+    },
+    {
+      "ts": "2026-04-27T16:21:00",
+      "type": "weight",
+      "field": "entry_near_support",
+      "from": 1,
+      "to": 0,
+      "samples": 93
+    },
+    {
+      "ts": "2026-04-28T18:04:40",
+      "type": "threshold",
+      "field": "s3",
+      "from": 2,
+      "to": 4,
+      "samples": 1454
+    },
+    {
+      "ts": "2026-04-28T18:04:40",
+      "type": "threshold",
+      "field": "s4",
+      "from": 2,
+      "to": 6,
+      "samples": 1454
+    }
+  ]
+}

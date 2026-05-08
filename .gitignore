@@ -1,0 +1,32 @@
+# ── 민감 정보 ─────────────────────────────────────────────
+.env
+config.py
+
+# ── Claude Code ───────────────────────────────────────────
+.claude/
+
+# ── Python ────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+
+# ── 출력 / 결과 데이터 ────────────────────────────────────
+output/charts/
+output/results/
+backtest/results/
+data/screening_log.csv
+backtest/auto_check.log
+backtest/.last_check
+
+# ── IDE ───────────────────────────────────────────────────
+.idea/
+.vscode/
+*.iml
+
+# ── OS ────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
